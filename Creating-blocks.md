@@ -1,10 +1,10 @@
 # Creating blocks
-* [Creating blocks](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/_new#creating-blocks-1)
-* [Blocks Types:](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/_new#blocks-types2-Plus-Plus/wiki/_new#blocks-types)
-* * [Wires](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/_new#wires)
-* * [Mechanism](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/_new#mechanism)
-* * [Block](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/_new#block)
-* [When I created MyBlock](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/_new#when-i-created-myblock)
+* [Creating blocks](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/Creating-blocks#creating-blocks-1)
+* [Blocks Types:](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/Creating-blocks#blocks-types2-Plus-Plus/wiki/_new#blocks-types)
+* * [Wires](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/Creating-blocks#wires)
+* * [Mechanism](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/Creating-blocks#mechanism)
+* * [Block](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/Creating-blocks#block)
+* [When I created MyBlock](https://github.com/Agzam4/The-Light-2-Plus-Plus/wiki/Creating-blocks#when-i-created-myblock)
 
 ## Creating blocks
 All classes must inherit extends the `game.Block.java`
